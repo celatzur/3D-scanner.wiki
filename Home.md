@@ -6,12 +6,14 @@ Turntable for a 3D scanner controlled with arduino, who also shoots, via bluetto
 
 Components:
 
-    Arduino Nano
-    4 push buttons (play, shoot, turn a step clockwise, turn a step counter-clockwise)
-    On/off button for bluetooth
-    Cheap Bluetooth device
-    28BYJ-48 Stepper Motor
-    ULN2003 driver for the motor
+   - Arduino Nano
+   - 4 push buttons (play, shoot)
+   - On/off switch for bluetooth
+   - Cheap Bluetooth device
+   - 28BYJ-48 Stepper Motor
+   - ULN2003 driver for the motor
+
+I saw no need for buttons to turn a step clockwise and turn a step counter-clockwise
 
 First version of the interior, without any circuitry, showing just the stepper motor and the hole for the mini-usb power input:
 
