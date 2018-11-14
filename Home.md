@@ -15,7 +15,7 @@ Components:
 
 This is the schematic of the project:
 
-<img src="https://github.com/celatzur/3D-scanner/blob/master/images/3DScanner_v02%20Sketch%202_schem.jpg" width="952" height="666" />
+<img src="https://github.com/celatzur/3D-scanner/blob/master/images/3DScanner_v02%20Sketch%202_schem.jpg" width="728" height="656" />
 
 First version of the interior, without any circuitry, showing just the stepper motor and the hole for the mini-usb power input:
 
