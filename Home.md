@@ -2,7 +2,7 @@ Welcome to the 3D-scanner wiki!
 
 <img src="https://github.com/celatzur/3D-scanner/blob/master/images/3DScanner_v01.jpg" width="448" height="366" />
 
-Turntable for a 3D scanner controlled with arduino, who also shoots, via bluettoth, a phone camera to reconstruct the object with photogrametry
+This is a turntable for a 3D scanner controlled with arduino, who also shoots, via bluetooth, a phone camera to later reconstruct the object with photogrametry on a computer.
 
 Components:
 
@@ -13,7 +13,9 @@ Components:
    - 28BYJ-48 Stepper Motor
    - ULN2003 driver for the motor
 
-I saw no need for buttons to turn a step clockwise and turn a step counter-clockwise
+This is the schematic of the project:
+
+<img src="https://github.com/celatzur/3D-scanner/blob/master/images/3DScanner_v02%20Sketch%202_schem.jpg" width="952" height="666" />
 
 First version of the interior, without any circuitry, showing just the stepper motor and the hole for the mini-usb power input:
 
