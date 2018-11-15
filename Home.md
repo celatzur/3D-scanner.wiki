@@ -26,3 +26,7 @@ Teardown of the bluetooth device that will be used to automatically take photos 
 <img src="https://github.com/celatzur/3D-scanner/blob/master/images/Bluetooth_original.jpg" width="416" height="312" />
 
 
+Label for the device, made with InkScape. The white parts are meant to be cutted off, and the grey circles hopefully will mask enough the led light in order to no distort the photos.
+
+<img src="https://github.com/celatzur/3D-scanner/blob/master/images/label_v04.png" width="412" height="331" />
+
