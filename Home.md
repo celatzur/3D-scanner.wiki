@@ -2,7 +2,7 @@ Welcome to the 3D-scanner wiki!
 
 <img src="https://github.com/celatzur/3D-scanner/blob/master/images/3DScanner_v01.jpg" width="448" height="366" />
 
-This is a turntable for a 3D scanner controlled with arduino, who also shoots, via bluetooth, a phone camera to later reconstruct the object with photogrametry on a computer.
+This is a turntable for a 3D scanner controlled with arduino, which also shoots, via bluetooth, a phone camera to later reconstruct the object with photogrametry on a computer.
 
 Components:
 
@@ -28,5 +28,5 @@ Teardown of the bluetooth device that will be used to automatically take photos 
 
 Label for the device, made with InkScape. The white parts are meant to be cutted off, and the grey circles hopefully will mask enough the led light in order to no distort the photos.
 
-<img src="https://github.com/celatzur/3D-scanner/blob/master/images/label_v04.png" width="412" height="331" />
+<img src="https://github.com/celatzur/3D-scanner/blob/master/images/label_v05.png" width="412" height="331" />
 
