@@ -32,4 +32,4 @@ Label for the device, made with InkScape. The white parts are meant to be cutted
 
 Wood varnish to protect the housing:
 
-<img src="https://github.com/celatzur/3D-scanner/blob/master/images/Housing_Varnish.jpeg" width="159" height="124" />
+<img src="https://github.com/celatzur/3D-scanner/blob/master/images/Housing_Varnish.jpeg" width="477" height="372" />
