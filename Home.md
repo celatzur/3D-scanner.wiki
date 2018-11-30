@@ -30,3 +30,6 @@ Label for the device, made with InkScape. The white parts are meant to be cutted
 
 <img src="https://github.com/celatzur/3D-scanner/blob/master/images/label_v06.png" width="412" height="331" />
 
+Wood varnish to protect the housing:
+
+<img src="https://github.com/celatzur/3D-scanner/blob/master/images/Housing_Varnish.jpeg" width="159" height="124" />
