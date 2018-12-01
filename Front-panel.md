@@ -12,4 +12,4 @@ Using inserts for wood I can screw the front panel. In this detail photo we can 
 
 Finished Front Panel, with the Power Up and the Bluetooth LEDs lights up.
 
-<img src="https://github.com/celatzur/3D-scanner/blob/master/images/FrontPanel_v04.jpg" width="480" height="450" />
+<img src="https://github.com/celatzur/3D-scanner/blob/master/images/FrontPanel_v04.jpeg" width="320" height="300" />
